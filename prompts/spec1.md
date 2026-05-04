@@ -1,0 +1,1 @@
+- Define el modulo de usuarios segun el framework Better-Auth, que incluya tabla de usuarios, sesiones para autenticacion, manejo de roles
